@@ -67,11 +67,11 @@ description: A 30-day inference engineering study using AMD MI300X and ROCm. Sce
     <h2 id="scenarios-title">Production scenarios</h2>
     <p class="section-intro">These five scenarios provide different workloads for model selection, performance work, and service design. They are candidates for experiments.</p>
     <ul class="area-list">
-      <li><strong>Coding agent</strong><span>Long context, repeated prefixes, tool calls, and cancellations. Study cache reuse, task latency, and session correctness.</span></li>
-      <li><strong>Access-controlled document assistant</strong><span>Retrieval over permitted documents. Compare answer quality, citations, model choice, latency, and tenant isolation.</span></li>
-      <li><strong>Voice support agent</strong><span>Streaming speech recognition, model response, and speech synthesis. Measure the first audible answer, gaps, and interruption.</span></li>
-      <li><strong>Creative studio</strong><span>Fast image or video previews with queued final renders. Study denoising, quality, memory use, and scheduling.</span></li>
-      <li><strong>Hosted inference API</strong><span>Interactive and batch tenants on shared capacity. Test admission, routing, cold starts, failures, and cost.</span></li>
+      <li><strong>Coding agent</strong><span>A session keeps a long context while tool calls add new text. We can compare prefix reuse and routing policies, then measure tool-to-token delay, task completion, and work left after cancellation.</span></li>
+      <li><strong>Access-controlled document assistant</strong><span>Users ask questions over documents with different access rules. We can compare retrieval and model choices while checking citations, answer quality, cache scope, and permission changes.</span></li>
+      <li><strong>Voice support agent</strong><span>Speech passes through endpoint detection, recognition, a language model, and synthesis. We can measure first audible response, gaps in playback, and how quickly generation stops when a caller interrupts.</span></li>
+      <li><strong>Creative studio</strong><span>Users want an early image or short clip preview, then a higher-quality export. We can compare sampling steps, denoising and VAE time, queue priority, memory peaks, and output quality.</span></li>
+      <li><strong>Hosted inference API</strong><span>Interactive and batch tenants share GPUs. We can test admission limits, routing, replica placement, cold starts, rollout failures, and cost per request that meets its latency target.</span></li>
     </ul>
   </div>
 </section>
