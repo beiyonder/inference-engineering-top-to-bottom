@@ -102,6 +102,8 @@ h1, h2, h3 { font-weight: 400; }
 .library-grid h3 { font-size: 1.6rem; margin: 1.5rem 0 .65rem; }
 .library-grid p { color: var(--muted); font-size: .99rem; margin-bottom: 1.4rem; }
 .library-grid a { font: 600 .8rem/1.5 var(--sans); }
+.library-links { list-style: none; padding: 0; margin: 1rem 0 0; }
+.library-links li { border-top: 1px solid var(--rule); padding: .55rem 0; font-size: .98rem; }
 .closing { display: grid; grid-template-columns: minmax(145px, 21%) minmax(0, 1fr); gap: clamp(1.5rem, 4vw, 5rem); border-top: 1px solid var(--ink); background: var(--paper-deep); margin: 0 calc(-1 * clamp(1.2rem, 4vw, 5.5rem)); padding: clamp(3rem, 5vw, 5rem) clamp(1.2rem, 4vw, 5.5rem) clamp(4rem, 6vw, 6rem); }
 .closing-aside { margin: 0; color: var(--oxide); font: italic 1.13rem/1.4 var(--serif); }
 .closing h2 { font-size: clamp(2.2rem, 4vw, 4.2rem); line-height: 1.08; letter-spacing: -.045em; margin-bottom: 1.2rem; }

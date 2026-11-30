@@ -100,8 +100,22 @@ description: Follow an open inference lab from the first question to measured be
     <h2 id="library-title">Three ways in.</h2>
     <div class="library-grid">
       <div><span class="library-state">Open now</span><h3>Questions</h3><p>What we want to understand before we touch a control.</p><a href="{{ '/' | relative_url }}#questions">Read the questions <span aria-hidden="true">↗</span></a></div>
-      <div><span class="library-state">Not yet published</span><h3>Experiments</h3><p>Workloads, methods, observations, and limits will appear after a run is ready to share.</p></div>
-      <div><span class="library-state">Not yet published</span><h3>Concepts</h3><p>Short explanations will connect measurements to queueing, memory, scheduling, and kernels.</p></div>
+      <div>
+        {% if site.experiments.size > 0 %}
+        <span class="library-state">Published work</span><h3>Experiments</h3>
+        <ul class="library-links">{% for report in site.experiments %}<li><a href="{{ report.url | relative_url }}">{{ report.title | escape }}</a></li>{% endfor %}</ul>
+        {% else %}
+        <span class="library-state">Not yet published</span><h3>Experiments</h3><p>Workloads, methods, observations, and limits will appear after a run is ready to share.</p>
+        {% endif %}
+      </div>
+      <div>
+        {% if site.concepts.size > 0 %}
+        <span class="library-state">Published work</span><h3>Concepts</h3>
+        <ul class="library-links">{% for concept in site.concepts %}<li><a href="{{ concept.url | relative_url }}">{{ concept.title | escape }}</a></li>{% endfor %}</ul>
+        {% else %}
+        <span class="library-state">Not yet published</span><h3>Concepts</h3><p>Short explanations will connect measurements to queueing, memory, scheduling, and kernels.</p>
+        {% endif %}
+      </div>
     </div>
   </div>
 </section>
