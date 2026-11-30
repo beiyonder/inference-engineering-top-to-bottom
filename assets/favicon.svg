@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="title">
+  <title>Inference Engineering</title>
+  <rect x="2" y="2" width="60" height="60" fill="#f5f1e8" stroke="#252d2b" stroke-width="2"/>
+  <path d="M13 17h14m-7 0v30m-7 0h14" fill="none" stroke="#252d2b" stroke-width="3"/>
+  <path d="M30 48l9-32" fill="none" stroke="#803b30" stroke-width="4"/>
+  <path d="M54 17H43v30h11M43 32h9" fill="none" stroke="#252d2b" stroke-width="3"/>
+</svg>
