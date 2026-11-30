@@ -8,9 +8,10 @@ alwaysApply: true
 - Write for a careful visitor. Use roughly 80% ASD-STE100-inspired clarity and 20% human voice. This is a style preference, not formal ASD-STE100 compliance. Do not copy the specification or other copyrighted text.
 - Use short, active sentences and consistent technical terms. Expand an unfamiliar term. Give units, timing boundaries, workload, and hardware with measurements. Do not trade precision for a dramatic title.
 - Do not use em dashes in public copy. Split the sentence or use a colon or comma when the relation is clear.
+- Use descriptive headings and ordinary explanations. Avoid quotable slogans, repeated \"not X, but Y\" contrasts, imagined reader motives, and repeated statements of rigor. Show the method and data instead.
 - Label an **assumption**, **hypothesis**, **observation**, **inference**, or **conclusion** accurately. A planned test is not a finding. Link a public conclusion to its protocol, manifest, reviewed evidence, analysis method, and limits.
 - Day 0 has no vetted public results. Prior private exploratory work is not publishable evidence by default. Never fabricate values, traces, endorsements, or deployments.
 - Separate offered load, completions, throughput, goodput, latency, errors, quality, and cost. Do not present a closed-loop capacity curve as an open-loop overload test.
-- Treat MI300X and ROCm as a concrete learning lens, not a vendor contest. A confirmed one-GPU hourly rate is not a multi-GPU quote. Seven scenarios are candidates, not promised deployments.
+- Treat MI300X and ROCm as the primary learning environment without making a vendor comparison. A confirmed one-GPU hourly rate is not a multi-GPU quote. The five production scenarios are candidates.
 - Never copy private logs, raw results, prompts, chat/terminal exports, credentials, PDFs, X-post drafts, or restricted material into this public repository. Review rights, privacy, and provenance before publication.
 - Correct a claim visibly: identify the old and new statement, explain the effect, and link the correction issue. Use the statuses in `docs/editorial.md`.
