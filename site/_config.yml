@@ -33,27 +33,15 @@ defaults:
     values:
       layout: default
 
-# The published site contains deliberate pages and assets, not repository working material.
-# Never add private logs, credentials, or raw results to this public repository at all.
+# The Pages build reads only site/. Keep working files outside this directory.
 exclude:
   - README.md
-  - CONTRIBUTING.md
-  - LICENSE
-  - docs/
-  - experiments/
-  - .cursor/
-  - .github/
-  - .gitignore
   - Gemfile
   - Gemfile.lock
   - vendor/
   - node_modules/
-  - scripts/
-  - data/
-  - results/
   - raw/
   - logs/
-  - X-posts/
   - "*.log"
   - "*.csv"
   - "*.jsonl"

@@ -4,9 +4,9 @@ A 30-day study of inference engineering using AMD Instinct MI300X and ROCm.
 
 [Website](https://beiyonder.github.io/inference-engineering-top-to-bottom/) · [Experiment proposals and corrections](https://github.com/beiyonder/inference-engineering-top-to-bottom/issues/new/choose)
 
-Philip Kiely's *Inference Engineering* provides a starting map. I will work from production scenarios: define the workload and requirements, choose models and infrastructure, build components, run experiments, and explain what the measurements show.
+Philip Kiely's [*Inference Engineering*](https://www.baseten.co/inference-engineering/) provides a starting map. I will work from production scenarios: define the workload and requirements, choose models and infrastructure, build components, run experiments, and explain what the measurements show.
 
-Day 0 contains a [measurement plan](docs/methods.md), an [initial protocol](experiments/one-gpu-capacity/protocol.md), and an [open question](https://beiyonder.github.io/inference-engineering-top-to-bottom/questions/where-does-waiting-time-go/). There is no public benchmark report yet.
+Day 0 contains a [measurement plan](docs/methods.md), an [initial lab protocol](labs/one-gpu-capacity/protocol.md), and an [open question](https://beiyonder.github.io/inference-engineering-top-to-bottom/questions/where-does-waiting-time-go/). There is no public benchmark report yet.
 
 The one-GPU rental rate is **$1.99/hour**. The compute budget is **up to $1,000**. The eight-GPU rate and availability need separate confirmation.
 
@@ -42,16 +42,17 @@ Use an [experiment proposal](.github/ISSUE_TEMPLATE/experiment-proposal.yml) to 
 
 | Path | Purpose |
 | --- | --- |
-| [`index.html`](index.html), [`_questions/`](_questions/), [`assets/`](assets/) | Public site and evolving questions. |
+| [`site/`](site/) | Jekyll source for the website, questions, experiments, concepts, and assets. |
+| [`labs/`](labs/) | Runnable protocols, manifests, analysis, and reviewed results. |
+| [`scenarios/`](scenarios/) | Production settings and the engineering questions they introduce. |
 | [`docs/methods.md`](docs/methods.md) | Measurement and publication method. |
 | [`docs/editorial.md`](docs/editorial.md) | Language, claim status, and corrections. |
-| [`experiments/one-gpu-capacity/`](experiments/one-gpu-capacity/) | Sample protocol and blank run manifest. |
 | [`CONTRIBUTING.md`](CONTRIBUTING.md) | Ways to participate and safety boundaries. |
 | [`.github/ISSUE_TEMPLATE/`](.github/ISSUE_TEMPLATE/) | Propose an experiment or request an evidence correction. |
 
 ## Publishing from the repository
 
-The repository is the source. A new question in `_questions/` needs a short front matter block (`title`, `summary`, `phase`, `status`, `order`) and a page body. The home page lists it automatically. Future experiment and concept pages use the `_experiments/` and `_concepts/` collections. The GitHub Pages workflow builds the site on each push to `main` and checks the public-file boundary first. It also builds pull requests without deploying them. Review links, rights, and claims before merging; the automated check cannot prove a file is safe to publish.
+The repository is the source. A new question in `site/_questions/` needs a short front matter block (`title`, `summary`, `phase`, `status`, `order`) and a page body. The home page lists it automatically. Future experiment and concept pages use `site/_experiments/` and `site/_concepts/`. The GitHub Pages workflow builds **only `site/`** on each push to `main` and checks the public-file boundary first. It also builds pull requests without deploying them. Review links, rights, and claims before merging; the automated check cannot prove a file is safe to publish.
 
 Original code and documentation in this repository use the [MIT License](LICENSE). Model weights, datasets, third-party material, and any later contributed results retain their own terms; do not assume this license grants rights to redistribute them.
 

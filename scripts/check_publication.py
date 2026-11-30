@@ -10,10 +10,9 @@ import sys
 
 ROOT = Path(__file__).resolve().parents[1]
 ALLOWED_ROOTS = {
-    ".cursor", ".github", "_layouts", "_questions", "assets", "docs",
-    "experiments", "scripts", "results",
+    ".cursor", ".github", "site", "docs", "labs", "scenarios", "scripts", "results",
 }
-ALLOWED_FILES = {".gitignore", "_config.yml", "README.md", "CONTRIBUTING.md", "LICENSE", "index.html"}
+ALLOWED_FILES = {".gitignore", "README.md", "CONTRIBUTING.md", "LICENSE"}
 ALLOWED_SUFFIXES = {".css", ".csv", ".html", ".json", ".md", ".mdc", ".py", ".svg", ".txt", ".yaml", ".yml"}
 PRIVATE_NAMES = {".env", ".DS_Store"}
 SECRET_MARKERS = (
