@@ -4,7 +4,7 @@
 
 ## Question and mechanism
 
-For a pinned model and a fixed request mix on one MI300X, how does client-visible service change as the number of simultaneous clients rises? We want the point where more simultaneous work stops improving *useful* completions under a declared latency and correctness target—not only the highest tokens per second.
+For a pinned model and a fixed request mix on one MI300X, how does client-visible service change as the number of simultaneous clients rises? We want the point where more simultaneous work stops improving *useful* completions under a declared latency and correctness target, not only the highest tokens per second.
 
 **Hypothesis:** More requests in flight can improve GPU occupancy at low concurrency. After scheduling and KV-cache pressure grow, queueing and first-token delay may rise faster than completed goodput. This is a mechanism to test, not an observed MI300X behavior. If goodput and latency remain stable across the chosen range, or a client bottleneck explains the change, the hypothesis is not supported by this test.
 

@@ -1,6 +1,6 @@
 # Contributing
 
-You do not need a GPU to help. This is a public lab for questions, reproducible methods, and corrections—not a place to deposit a private benchmark dump. GitHub issues and pull requests are the discussion and review path; there is no separate community platform.
+You do not need a GPU to help. This public lab is for questions, reproducible methods, and corrections. Do not deposit a private benchmark dump here. GitHub issues and pull requests are the discussion and review path; there is no separate community platform.
 
 ## Four useful contributions
 
