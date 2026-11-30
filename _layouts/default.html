@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="light">
+    <meta name="description" content="{{ page.description | default: site.description | escape }}">
+    <title>{% if page.title %}{{ page.title | escape }} · {% endif %}{{ site.title | escape }}</title>
+    <link rel="canonical" href="{{ page.url | absolute_url }}">
+    <link rel="stylesheet" href="{{ '/assets/site.css' | relative_url }}">
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <div class="site-shell">
+      <header class="site-header">
+        <a class="site-mark" href="{{ '/' | relative_url }}" aria-label="Inference Engineering, Top to Bottom — home">
+          <span class="site-mark-symbol" aria-hidden="true">I<span class="site-mark-rule">/</span>E</span>
+          <span class="site-mark-text">Inference Engineering<br><em>Top to Bottom</em></span>
+        </a>
+        <nav class="site-nav" aria-label="Main navigation">
+          <a href="{{ '/' | relative_url }}#questions">Questions</a>
+          <a href="{{ '/' | relative_url }}#method">Method</a>
+          <a href="{{ '/' | relative_url }}#areas">Scope</a>
+          <a href="https://github.com/beiyonder/inference-engineering-top-to-bottom/issues/new/choose">Contribute</a>
+        </nav>
+      </header>
+
+      <main id="main" tabindex="-1">{{ content }}</main>
+
+      <footer class="site-footer">
+        <div>
+          <span class="footer-symbol" aria-hidden="true">I / E</span>
+          <p>MI300X Inference Lab<br><span>Open questions. Measured answers.</span></p>
+        </div>
+        <div class="footer-links">
+          <a href="{{ '/' | relative_url }}">Start here</a>
+          <a href="https://github.com/beiyonder/inference-engineering-top-to-bottom">Source on GitHub</a>
+          <a href="https://github.com/beiyonder/inference-engineering-top-to-bottom/issues/new/choose">Open an issue</a>
+        </div>
+        <small>Day 0 is a beginning, not a result.</small>
+      </footer>
+    </div>
+  </body>
+</html>

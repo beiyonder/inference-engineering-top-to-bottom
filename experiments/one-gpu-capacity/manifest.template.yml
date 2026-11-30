@@ -1,0 +1,66 @@
+# Blank run-manifest template. null means not recorded; never interpret it as zero.
+# Copy and complete for a new run. Do not commit private inputs, endpoints, secrets, or raw logs.
+status: proposed # change to measured only after a real run and publication review
+question: null
+hypothesis: null
+falsifying_observation: null
+run:
+  id: null
+  date_utc: null
+  operator_or_public_alias: null
+  protocol_revision: null
+  client_code_revision: null
+  environment:
+    gpu_model: null
+    gpu_count: null
+    host_cpu_and_memory: null
+    rocm_and_driver_version: null
+    container_image_digest: null
+    engine_name_and_revision: null
+    launch_settings: null
+    relevant_environment: null # public, non-secret values only
+  model:
+    identifier: null
+    revision: null
+    tokenizer_revision: null
+    quantization: null
+    license_and_publication_rights_checked: null
+  workload:
+    input_set_identifier_and_rights: null # no raw private prompts
+    prompt_token_distribution: null
+    requested_output_token_distribution: null
+    sampling_and_stop_rules: null
+    correctness_check: null
+    client_mode: closed_loop
+    concurrency_levels: null
+    level_order: null
+    warmup_rule: null
+    timed_duration_per_level: null
+    repetitions: null
+    latency_service_target: null
+  capture:
+    clock_and_timestamp_boundaries: null
+    inter_token_latency_definition: null
+    token_count_method: null
+    gpu_memory_and_utilization_tool: null
+    gpu_sample_interval: null
+    attempted_admitted_completed_failure_timeout_cancellation_counts: null
+    client_and_host_pressure: null
+    raw_record_location_private: null # do not publish a private path or endpoint
+  budget:
+    hourly_rate_and_source: null
+    maximum_cost: null
+    actual_cost: null
+analysis:
+  code_revision_or_derivation: null
+  timed_window_and_exclusions: null
+  units_and_denominators: null
+  repetitions_and_sample_counts: null
+  latency_percentile_method: null
+  goodput_definition: null
+  approved_public_evidence_link: null
+  limitations_and_alternative_explanations: null
+publication:
+  rights_privacy_and_secret_review: null
+  claim_status: proposed
+  correction_issue_link: null

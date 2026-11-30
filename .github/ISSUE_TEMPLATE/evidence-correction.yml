@@ -1,0 +1,35 @@
+name: Challenge evidence or request a correction
+description: Trace a public claim to a reproducible concern.
+title: "Evidence correction: "
+body:
+  - type: markdown
+    attributes:
+      value: "Do not post secrets, personal data, private logs, or unreviewed raw runs. For a possible exposure, alert maintainers without quoting the sensitive content in a public issue."
+  - type: input
+    id: location
+    attributes:
+      label: Public claim or artifact link
+      description: Link to the exact page, line, figure, or revision.
+    validations:
+      required: true
+  - type: textarea
+    id: concern
+    attributes:
+      label: Statement and concern
+      description: Quote only public text. Is the issue a definition, computation, provenance, quality, privacy, or unsupported inference?
+    validations:
+      required: true
+  - type: textarea
+    id: check
+    attributes:
+      label: How to check
+      description: Give a safe counterexample, analysis step, corrected definition, or specific missing evidence. Explain any relevant uncertainty.
+    validations:
+      required: true
+  - type: textarea
+    id: impact
+    attributes:
+      label: Likely effect
+      description: Which conclusion or decision might change? If unknown, say so.
+    validations:
+      required: false

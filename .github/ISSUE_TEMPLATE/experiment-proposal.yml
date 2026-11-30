@@ -1,0 +1,35 @@
+name: Propose an experiment
+description: A bounded question with a mechanism, cost, and evidence plan.
+title: "Experiment: "
+body:
+  - type: markdown
+    attributes:
+      value: "Propose one test, not a promised deployment. Do not include private prompts, logs, endpoints, or credentials."
+  - type: textarea
+    id: decision
+    attributes:
+      label: Question and decision
+      description: What will this experiment help us decide, and for which use case?
+    validations:
+      required: true
+  - type: textarea
+    id: mechanism
+    attributes:
+      label: Prediction and falsifier
+      description: Explain a mechanism and an observation that would weaken it.
+    validations:
+      required: true
+  - type: textarea
+    id: design
+    attributes:
+      label: Workload and controls
+      description: Specify model, request mix, comparison, quality/correctness check, timing boundary, and what stays fixed.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidence, limits, and cost
+      description: What measurements, safe-to-share data, analysis, and estimated machine-hours are needed? What could confound the answer?
+    validations:
+      required: true

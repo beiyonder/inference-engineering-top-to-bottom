@@ -1,0 +1,66 @@
+title: Inference Engineering, Top to Bottom
+description: An open, evidence-first lab for learning how inference works from request to GPU.
+url: https://beiyonder.github.io
+baseurl: /inference-engineering-top-to-bottom
+markdown: kramdown
+permalink: pretty
+
+collections:
+  questions:
+    output: true
+    permalink: /questions/:name/
+  experiments:
+    output: true
+    permalink: /experiments/:name/
+  concepts:
+    output: true
+    permalink: /concepts/:name/
+
+defaults:
+  - scope:
+      path: ""
+      type: questions
+    values:
+      layout: default
+  - scope:
+      path: ""
+      type: experiments
+    values:
+      layout: default
+  - scope:
+      path: ""
+      type: concepts
+    values:
+      layout: default
+
+# The published site contains deliberate pages and assets, not repository working material.
+# Never add private logs, credentials, or raw results to this public repository at all.
+exclude:
+  - README.md
+  - CONTRIBUTING.md
+  - LICENSE
+  - docs/
+  - experiments/
+  - .cursor/
+  - .github/
+  - .gitignore
+  - Gemfile
+  - Gemfile.lock
+  - vendor/
+  - node_modules/
+  - scripts/
+  - data/
+  - results/
+  - raw/
+  - logs/
+  - X-posts/
+  - "*.log"
+  - "*.csv"
+  - "*.jsonl"
+  - "*.sqlite"
+  - "*.db"
+  - "*.pdf"
+  - "*.ipynb"
+  - "*.parquet"
+  - "*.env"
+  - ".env*"

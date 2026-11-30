@@ -1,0 +1,47 @@
+# Built site and local tools
+_site/
+.jekyll-cache/
+.sass-cache/
+.bundle/
+vendor/
+.DS_Store
+
+# Credentials and local configuration (review tracked files separately)
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+*.kubeconfig
+id_rsa*
+id_ed25519*
+
+# Raw or private experimental material; vetted summaries need explicit review
+results/
+raw/
+dumps/
+exports/
+private/
+logs/
+*.log
+*.jsonl
+*.ndjson
+*.parquet
+*.arrow
+*.sqlite
+*.db
+*.safetensors
+*.gguf
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.pdf
+
+# Temporary and generated files
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+*.tmp
+*.swp
