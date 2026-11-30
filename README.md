@@ -2,6 +2,8 @@
 
 *A 30-day open lab in inference engineering.* The working lab is the **MI300X Inference Lab**.
 
+**[Open the atlas](https://beiyonder.github.io/inference-engineering-top-to-bottom/)** · [Propose an experiment or challenge a claim](https://github.com/beiyonder/inference-engineering-top-to-bottom/issues/new/choose)
+
 If you have ever seen a throughput number and wondered what it means for a person waiting on a response, start here. We will follow a request from client to host, container, engine, model and GPU, then back to the user. We will measure the whole path before we credit a kernel, a scheduler, or a larger machine for a change.
 
 This is Day 0. There are **no vetted public measurements or findings** in this repository yet. Earlier private exploratory runs exist, but they are not evidence for any claim here. A result becomes public only after its workload, environment, raw-to-summary method, limitations, and permission to publish have been checked. Do not treat a proposed experiment as a result.
@@ -32,7 +34,7 @@ We use AMD ROCm and MI300X as a concrete lens, **not a vendor contest**. Kernel 
 
 Each published claim should name its status: **assumption, hypothesis, observation, inference, or conclusion**. A protocol states a question and expected mechanism before a run. A run records the exact model and revision, software and hardware, launch settings, client workload, request and token distributions, timing definitions, failures, and analysis code or derivation. Report repeated measurements and uncertainty where appropriate. Show both useful work completed and the cost of producing it. If an observation conflicts with a story, change the story.
 
-We do not upload server logs, prompts, documents, credentials, raw private runs, or unreviewed dumps. A summary can be public only if its inputs are publishable and its method can be inspected. See [methods](docs/methods.md) and [editorial standards](docs/editorial.md).
+We do not upload private prompts or documents, credentials, raw private runs, or unreviewed logs and dumps. A result can be public only if its inputs are publishable and its method can be inspected. Curated, sanitized per-request data and logs may be published after review. See [methods](docs/methods.md) and [editorial standards](docs/editorial.md).
 
 ## Start here on Day 0
 
@@ -52,6 +54,10 @@ There is no leaderboard and no need to buy hardware to participate. A careful co
 | [`experiments/one-gpu-capacity/`](experiments/one-gpu-capacity/) | Sample protocol and blank run manifest. |
 | [`CONTRIBUTING.md`](CONTRIBUTING.md) | Ways to participate and safety boundaries. |
 | [`.github/ISSUE_TEMPLATE/`](.github/ISSUE_TEMPLATE/) | Propose an experiment or request an evidence correction. |
+
+## Publishing from the repository
+
+The repository is the source. A new question in `_questions/` needs a short front matter block (`title`, `summary`, `phase`, `status`, `order`) and a page body. The home page lists it automatically. Future experiment and concept pages use the `_experiments/` and `_concepts/` collections. The GitHub Pages workflow builds the site on each push to `main` and checks the public-file boundary first. It also builds pull requests without deploying them. Review links, rights, and claims before merging; the automated check cannot prove a file is safe to publish.
 
 Original code and documentation in this repository use the [MIT License](LICENSE). Model weights, datasets, third-party material, and any later contributed results retain their own terms; do not assume this license grants rights to redistribute them.
 
